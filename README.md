@@ -1,7 +1,8 @@
 # One-Line Cheeseburger Recipe
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/c/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27)
-[![make.fun](https://make.fun/badge.svg)](https://make.fun)
+[![make.fun](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27.svg)](https://make.fun/c/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27)
+[![rank](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/qaz19qpl/cheeseburger-one-line-20261223/rank.svg)](https://make.fun/c/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27)
+[![reward](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/qaz19qpl/cheeseburger-one-line-20261223/reward.svg)](https://make.fun/c/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27)
 [![GitHub](https://img.shields.io/badge/GitHub-qaz19qpl-181717?logo=github)](https://github.com/qaz19qpl)
 
 A tiny Python program that writes a one-line (156-character) recipe for a
